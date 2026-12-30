@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Mikey Animes</title>
+<style>
+  body{margin:0;font-family:system-ui,sans-serif;background:#2e2e2e;color:#f2eefc;
+    min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
+  h1{font-size:26px;margin:0 0 10px}
+  p{color:#c9c9c9;line-height:1.55;margin:0 0 22px}
+  a{display:block;background:#8b5cf6;color:#fff;text-decoration:none;font-weight:700;
+    padding:16px;border-radius:16px;margin:10px auto;max-width:340px}
+  a.sec{background:#454545}
+</style>
+</head>
+<body>
+<div>
+  <h1>Mikey Animes</h1>
+  <p>Se você já tem o app, ele abre direto no anime.<br>
+     Se não tem, baixe aqui:</p>
+  <a href="/assets/apk/MikeyAnimes-1.0.5.apk">Baixar o Mikey Animes</a>
+  <a class="sec" href="/">Ver todos os meus aplicativos</a>
+</div>
+<script>
+  var id = location.pathname.split('/').filter(Boolean).pop();
+  if (id && /^[0-9]+$/.test(id)) {
+    setTimeout(function(){ location.href = 'mikeyanimes://anime/' + id; }, 400);
+  }
+</script>
+</body>
+</html>
