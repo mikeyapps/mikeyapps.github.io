@@ -20,10 +20,12 @@
   <h1>Mikey Animes</h1>
   <p>Se você já tem o app, ele abre direto no anime.<br>
      Se não tem, baixe aqui:</p>
-  <a href="/assets/apk/MikeyAnimes-1.0.5.apk">Baixar o Mikey Animes</a>
+  <a href="/assets/apk/MikeyAnimes-1.0.6.apk">Baixar o Mikey Animes</a>
   <a class="sec" href="/">Ver todos os meus aplicativos</a>
 </div>
 <script>
+  // Se o app estiver instalado mas o Android não abriu sozinho,
+  // tenta abrir pelo esquema do app.
   var id = location.pathname.split('/').filter(Boolean).pop();
   if (id && /^[0-9]+$/.test(id)) {
     setTimeout(function(){ location.href = 'mikeyanimes://anime/' + id; }, 400);
