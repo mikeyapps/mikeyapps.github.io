@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.mikeycraft.animes",
+    "sha256_cert_fingerprints": [
+      "E4:2E:76:C5:2D:B5:D3:59:61:20:6D:97:A8:5F:2D:58:D0:76:19:64:A3:C9:82:DE:17:4C:C3:43:AC:80:15:55"
+    ]
+  }
+}]
